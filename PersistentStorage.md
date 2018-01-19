@@ -11,49 +11,53 @@ One of the two ways Coordinate [persists state](https://en.wikipedia.org/wiki/Pe
 
 ```xml
 <sql>
-        <statement>
+    <statement>
         CREATE TABLE IF NOT EXISTS templates
         (
-                _id                     INTEGER PRIMARY KEY AUTOINCREMENT,
-                title                   TEXT,
-                type                    INTEGER,
-                rows                    INTEGER,
-                cols                    INTEGER,
+            _id     INTEGER PRIMARY KEY AUTOINCREMENT,
+            title   TEXT,
+            type    INTEGER,
+            rows    INTEGER,
+            cols    INTEGER,
 
-                ecells                  TEXT,
-                erows                   TEXT,
-                ecols                   TEXT,
+            erand   INTEGER CHECK(erand >= 0),
+            ecells  TEXT,
+            erows   TEXT,
+            ecols   TEXT,
 
-                cnumb                   INTEGER,
-                rnumb                   INTEGER,
+            cnumb   INTEGER,
+            rnumb   INTEGER,
 
-                options                 TEXT,
+            options TEXT,
 
-                stamp                   INTEGER
+            stamp   INTEGER
         )
-        </statement>
+    </statement>
 
-        <statement>
+    <statement>
         CREATE TABLE IF NOT EXISTS grids
         (
-                _id             INTEGER PRIMARY KEY AUTOINCREMENT,
-                temp            INTEGER,
-                title           TEXT,
-                stamp           INTEGER
+            _id          INTEGER PRIMARY KEY AUTOINCREMENT,
+            temp         INTEGER,
+            person       TEXT,
+            activeRow    INTEGER CHECK(activeRow >= 0),
+            activeCol    INTEGER CHECK(activeCol >= 0),
+            oprions      TEXT,
+            stamp        INTEGER
         )
-        </statement>
+    </statement>
 
-        <statement>
+    <statement>
         CREATE TABLE IF NOT EXISTS entries
         (
-                _id             INTEGER PRIMARY KEY AUTOINCREMENT,
-                grid            INTEGER,
-                row             INTEGER,
-                col             INTEGER,
-                edata           TEXT,
-                stamp           INTEGER
+            _id     INTEGER PRIMARY KEY AUTOINCREMENT,
+            grid    INTEGER,
+            row     INTEGER,
+            col     INTEGER,
+            edata   TEXT,
+            stamp   INTEGER
         )
-        </statement>
+    </statement>
 </sql>
 ```
 
