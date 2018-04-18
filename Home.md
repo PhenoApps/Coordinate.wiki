@@ -9,3 +9,5 @@ Welcome to the Coordinate wiki!
 <img src="EntryModels.png" alt="EntryModels Class Diagram" />
 
 <img src="JoinedGridModels.png" alt="JoinedGridModels Class Diagram" />
+
+<img src="Exporter.png" alt="Exporter Class Diagram" />
