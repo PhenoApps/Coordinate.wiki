@@ -1,7 +1,7 @@
 
 <img src="templates.png" alt="templates table" align="left" />
 
-<img src="projects.png" alt="projects table" align="left" />
+<img src="projects.png" alt="projects table" align="right" />
 
 <img src="grids.png" alt="grids table" align="right" />
 
