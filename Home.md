@@ -7,3 +7,5 @@ Welcome to the Coordinate wiki!
 <img src="TemplateModels.png" alt="TemplateModels Class Diagram" />
 
 <img src="EntryModels.png" alt="EntryModels Class Diagram" />
+
+<img src="JoinedGridModels.png" alt="JoinedGridModels Class Diagram" />
