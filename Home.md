@@ -5,3 +5,5 @@ Welcome to the Coordinate wiki!
 <img src="Cells.png" alt="Cells Class Diagram" />
 
 <img src="TemplateModels.png" alt="TemplateModels Class Diagram" />
+
+<img src="EntryModels.png" alt="EntryModels Class Diagram" />
