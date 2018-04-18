@@ -73,4 +73,4 @@ One of the two ways Coordinate [persists state](https://en.wikipedia.org/wiki/Pe
 </sql>
 ```
 
-The other way Coordinate persists state is by storage provided by [`SharedPreferences`](https://developer.android.com/reference/android/content/SharedPreferences.html).  Coordinate persists the long `CurrentGrid` and the integer `UpdateVersion`.
+The other way Coordinate persists state is by storage provided by [`SharedPreferences`](https://developer.android.com/reference/android/content/SharedPreferences.html).  Coordinate persists the longs `CurrentGrid` and `CurrentProject`, the boolean `SoundOFF`, and the integer `UpdateVersion`.
