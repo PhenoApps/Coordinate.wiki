@@ -1,11 +1,8 @@
 
-<img src="templates.png" alt="templates table" align="left" />
+<img src="templates_projects.png" alt="templates and projects tables"
+  align="left" />
 
-<img src="projects.png" alt="projects table" align="right" />
-
-<img src="grids.png" alt="grids table" align="right" />
-
-<img src="entries.png" alt="entries table" align="right" />
+<img src="grids_entries.png" alt="grids and entries tables" align="right" />
 
 One of the two ways Coordinate [persists state](https://en.wikipedia.org/wiki/Persistence_(computer_science)) is by storage in four [SQLite](https://en.wikipedia.org/wiki/SQLite) tables named `templates`, `projects`, `grids`, and `entries` and described by the [entity-relationship](https://en.wikipedia.org/wiki/Entity–relationship_model) diagrams.  If the tables need to be created, Coordinate creates them by executing the SQL statements inside an XML file whose contents are shown below.
 
