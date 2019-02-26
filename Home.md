@@ -11,3 +11,5 @@ Welcome to the Coordinate wiki!
 <img src="JoinedGridModels.png" alt="JoinedGridModels Class Diagram" />
 
 <img src="Exporter.png" alt="Exporter Class Diagram" />
+
+<img src="Elements.png" alt="Elements Class Diagram" />
