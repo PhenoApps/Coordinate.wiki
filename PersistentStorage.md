@@ -1,6 +1,6 @@
 
 <img src="templates_projects.png" alt="templates and projects tables"
-  align="left" /><img src="grids_entries.png" alt="grids and entries tables" align="right" />One of the two ways Coordinate [persists state](https://en.wikipedia.org/wiki/Persistence_(computer_science)) is by storage in four [SQLite](https://en.wikipedia.org/wiki/SQLite) tables named `templates`, `projects`, `grids`, and `entries` and described by the [entity-relationship](https://en.wikipedia.org/wiki/Entity–relationship_model) diagrams.  If the tables need to be created, Coordinate creates them by executing the SQL statements inside an XML file whose contents are shown below.
+  align="left" /><img src="grids_entries.png" alt="grids and entries tables" align="right" />One of the three ways Coordinate [persists state](https://en.wikipedia.org/wiki/Persistence_(computer_science)) is by storage in four [SQLite](https://en.wikipedia.org/wiki/SQLite) tables named `templates`, `projects`, `grids`, and `entries` and described by the [entity-relationship](https://en.wikipedia.org/wiki/Entity–relationship_model) diagrams.  If the tables need to be created, Coordinate creates them by executing the SQL statements inside an XML file whose contents are shown below.
 
 <br clear="all" />
 
@@ -68,4 +68,6 @@
 </sql>
 ```
 
-The other way Coordinate persists state is by storage provided by [`SharedPreferences`](https://developer.android.com/reference/android/content/SharedPreferences.html).  Coordinate persists the longs `CurrentGrid` and `CurrentProject`, the boolean `SoundOFF`, and the integer `UpdateVersion`.
+The second way Coordinate persists state is by storage provided by [`SharedPreferences`](https://developer.android.com/reference/android/content/SharedPreferences.html).  Coordinate persists the longs `CurrentGrid` and `CurrentProject` and the integer `UpdateVersion`.
+
+The third way Coordinate persists state is by preferences XML resource.  Coordinate persists the `ListPreference`s Advancement, ProjectExport, and UniquenessList and the `CheckBoxPreference`s SoundOn and UniquenessCheckBox.
