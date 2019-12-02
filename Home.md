@@ -12,4 +12,6 @@ Welcome to the Coordinate wiki!
 
 <img src="Exporter.png" alt="Exporter Class Diagram" />
 
+<img src="Table.png" alt="Table Class Diagram" />
+
 <img src="Elements.png" alt="Elements Class Diagram" />
