@@ -14,4 +14,6 @@ Welcome to the Coordinate wiki!
 
 <img src="Table.png" alt="Table Class Diagram" />
 
+<img src="Deleter.png" alt="Deleter Class Diagram" />
+
 <img src="Elements.png" alt="Elements Class Diagram" />
