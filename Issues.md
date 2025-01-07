@@ -1,6 +1,6 @@
 ## Creation
 
-Open new issues [here](https://github.com/PhenoApps/Field-Book/issues/new/choose). When opening a new issue, you will be prompted to choose a predefined template. Before creating a new issue, search existing issues to ensure that your bug or feature request does not previously exist.
+Open new issues [here](https://github.com/PhenoApps/Coordinate/issues/new/). Before creating a new issue, search existing issues to ensure that your bug or feature request does not previously exist.
 
 ## Bug Reporting
 
