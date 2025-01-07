@@ -76,7 +76,7 @@ The third way Coordinate persists state is by preferences XML resource.  Coordin
 
 
 
-## Database structure
+## Structure
 
 <img src="optionalField.png" alt="OptionalField Classes and Containers" />
 
