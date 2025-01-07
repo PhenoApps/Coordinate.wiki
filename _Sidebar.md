@@ -6,6 +6,7 @@
 
 * ### [**Home**](https://github.com/PhenoApps/Coordinate/wiki)
 * ### [**Getting Started**](https://github.com/PhenoApps/Coordinate/wiki/Getting-Started)
+* ### [**Storage**](https://github.com/PhenoApps/Coordinate/wiki/Storage)
 * ### [**Style Guide**](https://github.com/PhenoApps/Coordinate/wiki/Style-Guide)
 * ### [**Contributing**](https://github.com/PhenoApps/Coordinate/wiki/Contributing)
 * ### [**Issues**](https://github.com/PhenoApps/Coordinate/wiki/Issues)
