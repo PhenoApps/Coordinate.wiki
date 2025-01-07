@@ -9,4 +9,3 @@
 * ### [**Style Guide**](https://github.com/PhenoApps/Coordinate/wiki/Style-Guide)
 * ### [**Contributing**](https://github.com/PhenoApps/Coordinate/wiki/Contributing)
 * ### [**Issues**](https://github.com/PhenoApps/Coordinate/wiki/Issues)
-* ### [**FAQ**](https://github.com/PhenoApps/Coordinate/wiki/Troubleshooting-and-FAQ)
